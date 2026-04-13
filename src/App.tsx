@@ -1,10 +1,11 @@
 
 import './App.css'
+import LoadingPage from './pages/LoadingPage/LoadingPage.tsx'
 
 function App() {
   return (
     <>
-      <p>page in progress</p>
+      <LoadingPage />
     </>
   )
 }
